@@ -1,4 +1,4 @@
-# Git Feature-Branch Workflow Lab — Quick Reference
+# Git Feature-Branch Workflow Lab
 
 ## 1. Install Git (Windows)
 Download from [git-scm.com/install/windows](https://git-scm.com/install/windows) (accept defaults) or run via WinGet, then reopen CMD and verify:
